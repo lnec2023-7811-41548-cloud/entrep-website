@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.main{
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url(students.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+
+.navbar{
+   width: 1200px;
+    height: 75px;
+    margin: auto;
+    display: flex; /* Makes the navbar a flex container */
+    justify-content: space-between; /* Pushes the main items to the ends */
+    align-items: center;
+}
+
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+
+.logo{
+    color: #ff7200;
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu{
+    width: 400px;
+    display: flex; /* Keeps the menu items aligned */
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    height: 100%;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+ul li{
+    position: relative;
+    padding: 0 25px;
+    
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+    color: #ff7200;
+
+}
+
+.search{
+    width: 330px;
+    display: flex; /* Keeps the search elements aligned */
+    align-items: center;
+}
+
+.srch{
+    font-family: 'Times New Roman';
+    width: 200px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid #ff7200;
+    margin-top: 13px;
+    color: #fff;
+    border-right: none;
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+.btn{
+    width: 100px;
+    height: 40px;
+    background: #ff7200;
+    border: 2px solid #ff7200;
+    margin-top: 13px;
+    color: #fff;
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.btn:focus{
+    outline: none;
+}
+
+.srch:focus{
+    outline: none;
+}
+
+.content{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    color: #fff;
+    position: relative;
+}
+
+.content .par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+}
+
+.content h1{
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+
+.content .cn{
+    width: 160px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s ease;
+}
+
+.content .cn a{
+    text-decoration: none;
+    color: #000;
+    transition: .3s ease;
+}
+
+.cn:hover{
+    background-color: #fff;
+}
+
+.content span{
+    color: #ff7200;
+    font-size: 65px
+}
+
+
+.sub-menu-1{
+    display: none;
+    position: absolute;
+    top: 100%; /* Positions the sub-menu directly below the parent */
+    left: 0;
+    z-index: 10;
+    padding-top: 5px;
+    
+}
+
+.menu ul li:hover .sub-menu-1 {
+    display: block;
+    background: rgba(0, 0, 0, 0.5);
+    
+}
+
+.sub-menu-1 ul {
+    display: block;
+    padding: 0;
+}
+
+.sub-menu-1 ul li {
+    width: 150px;
+    padding: 10px;
+    border-bottom: 1px solid #fff;
+    background: transparent;
+    text-align: left;
+    border-radius: 20px;
+    
+}
+
+.sub-menu-1 ul li a {
+    padding: 5px 10px;
+}
+
+.sub-menu-1 ul li:last-child{
+    border-bottom: none;
+}
+
+.sub-menu-1 ul li a:hover{
+    color: #ff7200;
+}
+
+.menu ul li a {
+    font-size: 18px; /* You can adjust this value to your liking */
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.content {
+  margin-top: 0;
+  padding-top: 20px; /* Adjust this value to control the spacing */
+}
+
+.navbar {
+  margin-bottom: 0;
+}
+
+.services-page .content {
+    margin-top: 20px;
+}
